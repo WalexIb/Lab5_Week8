@@ -51,5 +51,6 @@
 			<attribute name="module" value="true"/>
 		</attributes>
 	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/dewal/OneDrive - Centennial College/CENTENNIAL COLLEGE DOCS/3rd FALL SEMESTER 25/COMP228 - JAVA PROGRAMMING/mysql-connector-j-9.5.0/mysql-connector-j-9.5.0.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
